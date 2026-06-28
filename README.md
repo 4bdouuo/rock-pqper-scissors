@@ -1,1 +1,1 @@
-# rock-pqper-scissors
+# rock-paper-scissors
